@@ -1,1 +1,3 @@
 Creating User avatar
+
+Added color theme
